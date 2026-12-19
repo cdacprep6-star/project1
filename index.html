@@ -1,3 +1,122 @@
-this website is live
-1st phase of CI/CD pipeline!!!
-2nd phase of CI/CD pipeline!!!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Starter Page</title>
+  <style>
+    /* Basic Reset & Typography */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9fafb;
+    }
+
+    /* Navigation Bar */
+    header {
+      background: #1f2937;
+      color: #fff;
+      padding: 1rem 2rem;
+    }
+    nav {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 1.5rem;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; color: #111827; }
+    .hero p { max-width: 600px; margin: 0 auto 2rem; color: #4b5563; }
+    .btn {
+      display: inline-block;
+      background: #2563eb;
+      color: #fff;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .btn:hover { background: #1d4ed8; }
+
+    /* Content Grid */
+    main {
+      max-width: 1000px;
+      margin: 3rem auto;
+      padding: 0 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .card h2 { margin-bottom: 0.5rem; font-size: 1.25rem; }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #6b7280;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <strong>MyBrand</strong>
+      <div>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to Your New Website</h1>
+    <p>This template uses semantic HTML5 tags and responsive CSS Grid so it looks great on both phones and desktops.</p>
+    <a href="#features" class="btn">Get Started</a>
+  </section>
+
+  <main id="features">
+    <article class="card">
+      <h2>Semantic Structure</h2>
+      <p>Uses proper tags like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;article&gt;</code> for better SEO and accessibility.</p>
+    </article>
+    <article class="card">
+      <h2>Mobile Ready</h2>
+      <p>Includes the viewport meta tag and auto-fitting CSS grid cards that adjust automatically to any screen size.</p>
+    </article>
+    <article class="card">
+      <h2>Zero Dependencies</h2>
+      <p>No external libraries required. Save this file as <code>index.html</code> and double-click to open it in any browser.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 MyBrand. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
